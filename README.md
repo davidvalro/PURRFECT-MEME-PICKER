@@ -56,6 +56,6 @@ Para clonar y ejecutar el proyecto en tu máquina, sigue estos sencillos pasos:
 
 ---
 
-### 👨‍💻 Nota del Desarrollador (Consolidación de Fundamentos)
+### 👨‍💻 Nota del Desarrollador
 
 Este proyecto fue crucial para afianzar el control directo sobre el **Document Object Model (DOM)**. A diferencia de las librerías modernas, donde el framework maneja el renderizado, aquí se utiliza la manipulación directa para crear la experiencia de usuario. Demuestra la capacidad de organizar una aplicación dinámica, gestionar la lógica de datos complejos y diseñar una interfaz de usuario completamente funcional utilizando únicamente las herramientas fundamentales del desarrollo web.
